@@ -1,0 +1,25 @@
+{
+  "name": "nexturn",
+  "version": "3.1.0",
+  "description": "Plataforma integral de gestión hospitalaria: turnos, autorizaciones, vacaciones, facturación y PQRS",
+  "main": "server.js",
+  "author": "Daniel David Arteaga Pérez",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "id-maquina": "node tools/license-tool.js --id",
+    "instalar-licencia": "node tools/license-tool.js --install"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mssql": "^10.x",
+    "jsonwebtoken": "^9.x",
+    "bcrypt": "^5.x",
+    "pdf-lib": "^1.x",
+    "nodemailer": "^6.x",
+    "imap": "^0.8.x"
+  }
+}
