@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AntionART/NexTurn/main/Logo/LOGO.png" alt="NexTurn" width="96">
+<img src="Logo/LOGO.png" alt="NexTurn" width="96">
 
 # NexTurn
 
@@ -76,7 +76,15 @@ Corre en un servidor de la red local, se usa desde el navegador y se conecta en 
 
 > Todas las capturas son de una instalación de demostración con datos ficticios.
 
-Las capturas del sistema operativo en producción se encuentran en la rama principal del repositorio privado y pueden compartirse bajo solicitud formal.
+| Inicio del día | Panel de Atención |
+|---|---|
+| ![Inicio](docs/screenshots/inicio.png) | ![Panel de Atención](docs/screenshots/panel-atencion.png) |
+| **Formulario / QR** | **Correo Electrónico** |
+| ![Formulario / QR](docs/screenshots/formulario-qr.png) | ![Correo Electrónico](docs/screenshots/correo-electronico.png) |
+| **Órdenes médicas** | **Soportes** |
+| ![Órdenes médicas](docs/screenshots/ordenes-medicas.png) | ![Soportes](docs/screenshots/soportes.png) |
+| **Estadísticas de solicitudes** | **Estadísticas de soportes** |
+| ![Estadísticas Formulario / QR](docs/screenshots/estadisticas-formulario.png) | ![Estadísticas Soportes](docs/screenshots/estadisticas-soportes.png) |
 
 ---
 
